@@ -31,7 +31,7 @@ To add an exam, follow "Adding a new exam" in
 ## The page
 
 `index.html` is the whole site, with no build step. Three panes, no header bar: left empty, the middle the six exams as
-a rising staircase (two flights of three on a narrower window, a stack on a phone), the right empty; no animation.
+two rising flights of three (a stack on a phone), the right empty; no animation.
 
 ## Publishing
 
